@@ -1,52 +1,40 @@
-# 💻 IT Interview Questions Bangladesh — Easy CV BD | আইটি ইন্টারভিউ প্রশ্ন ও টিপস
+# IT Interview Questions Bangladesh — আইটি ইন্টারভিউ প্রশ্ন
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+আইটি সাপোর্ট, নেটওয়ার্ক ও সফটওয়্যার পদের ভাইভায় **LAN, WAN, IP address** আর **troubleshooting ও data security**-র মৌলিক ধারণা থেকে প্রশ্ন আসেই। এই পেজে **IT support viva questions**-এর নমুনা ও প্রস্তুতির দিকনির্দেশনা দেওয়া হলো।
 
-**IT interview questions and viva tips for Bangladesh** by Easy CV BD — sample questions for IT support, network and software jobs.
+👉 **[লাইভ IT প্রশ্ন অনুশীলন করুন](https://easycvbd.com/interview-question-generator/it-interview-questions.php)** · [সব interview category](https://easycvbd.com/interview-question-generator/)
 
-**Easy CV BD-এর বাংলাদেশের আইটি ইন্টারভিউ প্রশ্ন ও ভাইভা টিপস** — আইটি সাপোর্ট, নেটওয়ার্ক ও সফটওয়্যার চাকরির নমুনা প্রশ্ন।
+## নমুনা প্রশ্ন (Sample Questions)
 
-> ✅ Public demo/SEO guide only — README only, sample questions only, no source code, no full dump. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, শুধু নমুনা প্রশ্ন, সোর্স কোড নেই।
+1. Tell us about yourself.
+2. What is LAN, WAN and IP address?
+3. How do you troubleshoot a slow computer?
+4. What is hardware vs software?
+5. How do you keep data secure?
 
-## 🔗 Links / লিংক
+## যেসব বিষয়ে প্রস্তুতি নেবেন
 
-| Item | Link |
-|---|---|
-| 👉 Live IT interview questions / লাইভ আইটি ইন্টারভিউ প্রশ্ন | https://easycvbd.com/interview-question-generator/it-interview-questions.php |
-| 🎤 All interview categories / সব ইন্টারভিউ ক্যাটাগরি | https://easycvbd.com/interview-question-generator/ |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+- **Networking** — LAN, WAN, IP, router ও switch-এর মৌলিক ধারণা
+- **Operating system** — Windows ইনস্টল, user account ও সাধারণ সেটিংস
+- **Troubleshooting** — ধীর কম্পিউটার, printer ও internet সমস্যা ধাপে ধাপে সমাধান
+- **Data security** — backup, antivirus, password ও access control
 
-## 📝 Sample Questions / নমুনা প্রশ্ন
+## উত্তর দেওয়ার টিপস
 
-| # | English | বাংলা |
-|---|---|---|
-| 1 | Tell us about yourself. | আপনার সম্পর্কে বলুন। |
-| 2 | What is LAN, WAN and IP address? | LAN, WAN ও IP অ্যাড্রেস কী? |
-| 3 | How do you troubleshoot a slow computer? | ধীর কম্পিউটার কীভাবে ঠিক করবেন? |
-| 4 | What is hardware vs software? | হার্ডওয়্যার ও সফটওয়্যারের পার্থক্য কী? |
-| 5 | How do you keep data secure? | ডেটা কীভাবে নিরাপদ রাখবেন? |
+- Networking, OS ও troubleshooting-এর মৌলিক বিষয় ঝালাই করুন
+- সমস্যা সমাধানের ধাপগুলো ক্রমানুসারে ব্যাখ্যা করুন
+- ফরমাল পোশাকে আগে পৌঁছান, সংক্ষেপে ও আত্মবিশ্বাসের সঙ্গে উত্তর দিন
 
-## 💡 Interview Tips / ইন্টারভিউ টিপস
+লাইভ পেজে Fresher ও Experienced — দুই স্তরের প্রশ্ন আলাদা করে অনুশীলন করা যায়, সঙ্গে আছে MCQ mock test।
 
-| English | বাংলা |
-|---|---|
-| Revise networking, OS and troubleshooting basics | নেটওয়ার্কিং, OS ও ট্রাবলশুটিং মৌলিক বিষয় ঝালাই করুন |
-| Explain problems step by step | সমস্যা ধাপে ধাপে ব্যাখ্যা করুন |
-| Formal dress, arrive early, be polite | ফরমাল পোশাক, আগে পৌঁছান, ভদ্র হোন |
-| Answer short, clear and confident | সংক্ষেপে, পরিষ্কার ও আত্মবিশ্বাসে উত্তর দিন |
+## সাধারণ প্রশ্ন
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**আরও প্রশ্ন কোথায় পাব?**
+উপরের লাইভ IT category পেজে পুরো প্রশ্নের সেট আছে।
 
-Screenshot placeholder: live page above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ পেজ উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
+**Interview-এর আগে CV ঠিক করব কীভাবে?**
+[CV Maker](https://easycvbd.com/resume) দিয়ে সাজিয়ে PDF download করুন।
 
-## 🔑 Keywords / কিওয়ার্ড
+---
 
-`it interview questions bangladesh` · `it viva bd` · `আইটি ইন্টারভিউ প্রশ্ন` · `আইটি ভাইভা` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| More questions? | আরও প্রশ্ন? | ✅ Open the live category page. / লাইভ ক্যাটাগরি পেজ খুলুন। |
-| Fresher friendly? | ফ্রেশারদের জন্য? | ✅ Yes, sample + tips. / হ্যাঁ, নমুনা + টিপস। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — IT interview questions, viva tips ও career tools: [easycvbd.com](https://easycvbd.com/)*
